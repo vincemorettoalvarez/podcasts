@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Small Print: A Moretto Family Paper Trail</title>
+    <link>https://podcasts.morettoalvarez.com/</link>
+    <atom:link href="https://podcasts.morettoalvarez.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>A family history podcast built from 148 Cleveland Plain Dealer entries, following Michael Moretto, his nine siblings, and the stories hidden in the small print.</description>
+    <language>en-us</language>
+    <copyright>Copyright 2026 Moretto Álvarez Family</copyright>
+    <lastBuildDate>Fri, 04 Dec 2026 19:23:00 -0700</lastBuildDate>
+    <itunes:author>Moretto Álvarez Family</itunes:author>
+    <itunes:summary>A family history podcast built from the Cleveland Plain Dealer archive.</itunes:summary>
+    <itunes:category text="History" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://podcasts.morettoalvarez.com/assets/cover.jpg" />
+    <image><url>https://podcasts.morettoalvarez.com/assets/cover.jpg</url><title>The Small Print: A Moretto Family Paper Trail</title><link>https://podcasts.morettoalvarez.com/</link></image>
+    <item>
+      <title>The Small Print: A Moretto Family Paper Trail</title>
+      <link>https://podcasts.morettoalvarez.com/</link>
+      <guid isPermaLink="false">the-small-print-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 19:23:00 -0700</pubDate>
+      <description>Cherb and Nina dig through all 148 Plain Dealer entries under the name Moretto and reconstruct a family's life from the small print: two headline stories, a roll call of ten siblings, and the obituary that was never printed.</description>
+      <itunes:duration>11:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcasts.morettoalvarez.com/assets/cover.jpg" />
+      <enclosure url="https://podcasts.morettoalvarez.com/assets/the-small-print-jazzy.mp3" length="16620191" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
